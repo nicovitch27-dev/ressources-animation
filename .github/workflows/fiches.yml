@@ -1,0 +1,20 @@
+name: Dernières fiches de jeux
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://animenpoche.fr/feed.xml"
+          max_post_count: 30
+          template: "- [$title]($url)$newline"
+          commit_message: "Nouvelles fiches de jeux"
+          committer_username: "anim-en-poche"
+          committer_email: "contact@animenpoche.fr"
