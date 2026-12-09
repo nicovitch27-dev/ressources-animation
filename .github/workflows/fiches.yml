@@ -15,6 +15,7 @@ jobs:
           feed_list: "https://animenpoche.fr/feed.xml"
           max_post_count: 30
           template: "- [$title]($url)$newline"
+          disable_html_encoding: true
           commit_message: "Nouvelles fiches de jeux"
           committer_username: "anim-en-poche"
           committer_email: "contact@animenpoche.fr"
