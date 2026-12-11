@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Codage - décodage : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/codage-decodage)
+<!-- BLOG-POST-LIST:START -->- [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
+- [Le chamboule-pièces (Penny Pitch) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-chamboule-pieces-penny-pitch)
+- [Formules secrètes : grands jeux](https://animenpoche.fr/jeux/grands-jeux/formules-secretes)
+- [Codage - décodage : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/codage-decodage)
 - [Les couleurs de Holi : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/les-couleurs-de-holi)
 - [Le paquet caché : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/le-paquet-cache)
 - [Les rennes égarés : jeux d'observation](https://animenpoche.fr/jeux/jeux-d-observation/les-rennes-egares)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Les puces savantes : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/les-puces-savantes)
 - [À pas de loup : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/a-pas-de-loup)
 - [Se lever tous ensemble : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/se-lever-tous-ensemble)
-- [Le mot interdit : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/le-mot-interdit)
-- [Les chasseurs et les fourmis : jeux de lutte](https://animenpoche.fr/jeux/jeux-de-lutte/les-chasseurs-et-les-fourmis)
-- [Look up, look down : jeux de connaissance](https://animenpoche.fr/jeux/jeux-de-connaissance/look-up-look-down)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
