@@ -6,7 +6,9 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
+<!-- BLOG-POST-LIST:START -->- [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
+- [Le filet du pêcheur : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-filet-du-pecheur)
+- [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
 - [Le chamboule-pièces (Penny Pitch) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-chamboule-pieces-penny-pitch)
 - [Formules secrètes : grands jeux](https://animenpoche.fr/jeux/grands-jeux/formules-secretes)
 - [Codage - décodage : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/codage-decodage)
@@ -29,13 +31,11 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [1, 2, 3 musique : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/1-2-3-musique)
 - [La tente à l'aveugle : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/la-tente-a-l-aveugle)
 - [Relais équilibre : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/relais-equilibre)
+- [Salade de fruits (Cerceaux) : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/salade-de-fruits-cerceaux)
 - [La mourre : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/la-mourre)
 - [La petite fille avec un accessoire : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/la-petite-fille-avec-un-accessoire)
 - [À la pêche (Go Fish) : jeux de cartes](https://animenpoche.fr/jeux/jeux-de-cartes/a-la-peche-go-fish)
 - [La poubelle à frisbee (façon Kan Jam) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/la-poubelle-a-frisbee-facon-kan-jam)
-- [Les puces savantes : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/les-puces-savantes)
-- [À pas de loup : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/a-pas-de-loup)
-- [Se lever tous ensemble : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/se-lever-tous-ensemble)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
