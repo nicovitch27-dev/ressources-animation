@@ -9,11 +9,13 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 <!-- BLOG-POST-LIST:START -->- [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
 - [Le filet du pêcheur : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-filet-du-pecheur)
 - [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
+- [Les Pieds Transporteurs : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/les-pieds-transporteurs)
 - [Le chamboule-pièces (Penny Pitch) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-chamboule-pieces-penny-pitch)
 - [Formules secrètes : grands jeux](https://animenpoche.fr/jeux/grands-jeux/formules-secretes)
 - [Codage - décodage : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/codage-decodage)
 - [Les couleurs de Holi : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/les-couleurs-de-holi)
 - [Le paquet caché : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/le-paquet-cache)
+- [La balade cailloux : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/la-balade-cailloux)
 - [Les rennes égarés : jeux d'observation](https://animenpoche.fr/jeux/jeux-d-observation/les-rennes-egares)
 - [Qui a le ballon ? : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/qui-a-le-ballon)
 - [Garder le contact : jeux de confiance](https://animenpoche.fr/jeux/jeux-de-confiance/garder-le-contact)
@@ -34,8 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Salade de fruits (Cerceaux) : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/salade-de-fruits-cerceaux)
 - [La mourre : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/la-mourre)
 - [La petite fille avec un accessoire : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/la-petite-fille-avec-un-accessoire)
-- [À la pêche (Go Fish) : jeux de cartes](https://animenpoche.fr/jeux/jeux-de-cartes/a-la-peche-go-fish)
-- [La poubelle à frisbee (façon Kan Jam) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/la-poubelle-a-frisbee-facon-kan-jam)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
