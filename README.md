@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
+<!-- BLOG-POST-LIST:START -->- [Chat ombre : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/chat-ombre)
+- [La météo du corps : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-meteo-du-corps)
+- [Ziggy, Ziggy : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/ziggy-ziggy)
+- [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
 - [Le filet du pêcheur : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-filet-du-pecheur)
 - [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
 - [Les Pieds Transporteurs : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/les-pieds-transporteurs)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [1, 2, 3 musique : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/1-2-3-musique)
 - [La tente à l'aveugle : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/la-tente-a-l-aveugle)
 - [Relais équilibre : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/relais-equilibre)
-- [Salade de fruits (Cerceaux) : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/salade-de-fruits-cerceaux)
-- [La mourre : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/la-mourre)
-- [La petite fille avec un accessoire : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/la-petite-fille-avec-un-accessoire)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
