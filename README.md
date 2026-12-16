@@ -6,7 +6,13 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Chat ombre : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/chat-ombre)
+<!-- BLOG-POST-LIST:START -->- [Un ou plusieurs crocodiles dans le lac : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/un-ou-plusieurs-crocodiles-dans-le-lac)
+- [Ciel-Terre-Mer : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/ciel-terre-mer)
+- [Kabaddi : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/kabaddi)
+- [Scavenger hunt : grands jeux](https://animenpoche.fr/jeux/grands-jeux/scavenger-hunt)
+- [Le carré à quatre : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-carre-a-quatre)
+- [L'équilibre du flamant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-equilibre-du-flamant)
+- [Chat ombre : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/chat-ombre)
 - [La météo du corps : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-meteo-du-corps)
 - [Ziggy, Ziggy : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/ziggy-ziggy)
 - [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
@@ -30,12 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Les cartes postales de la tortue voyageuse : grands jeux](https://animenpoche.fr/jeux/grands-jeux/les-cartes-postales-de-la-tortue-voyageuse)
 - [Le jeu de kim : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/le-jeu-de-kim)
 - [Kandis : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/kandis)
-- [Les pots de couleur : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/les-pots-de-couleur)
-- [La grotte des quarante voleurs : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/la-grotte-des-quarante-voleurs)
-- [La chenille : jeux de confiance](https://animenpoche.fr/jeux/jeux-de-confiance/la-chenille)
-- [1, 2, 3 musique : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/1-2-3-musique)
-- [La tente à l'aveugle : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/la-tente-a-l-aveugle)
-- [Relais équilibre : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/relais-equilibre)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
