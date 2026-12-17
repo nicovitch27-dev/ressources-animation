@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Un ou plusieurs crocodiles dans le lac : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/un-ou-plusieurs-crocodiles-dans-le-lac)
+<!-- BLOG-POST-LIST:START -->- [Le cercle (vitesse de réaction) : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/le-cercle-vitesse-de-reaction)
+- [Le président : jeux de cartes](https://animenpoche.fr/jeux/jeux-de-cartes/le-president)
+- [Bâton roule : jeux de mémoire](https://animenpoche.fr/jeux/jeux-de-memoire/baton-roule)
+- [Un ou plusieurs crocodiles dans le lac : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/un-ou-plusieurs-crocodiles-dans-le-lac)
 - [Ciel-Terre-Mer : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/ciel-terre-mer)
 - [Kabaddi : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/kabaddi)
 - [Scavenger hunt : grands jeux](https://animenpoche.fr/jeux/grands-jeux/scavenger-hunt)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [La tour naturelle : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/la-tour-naturelle)
 - [Le géant vert : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/le-geant-vert)
 - [Ni oui, ni non : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/ni-oui-ni-non)
-- [Les cartes postales de la tortue voyageuse : grands jeux](https://animenpoche.fr/jeux/grands-jeux/les-cartes-postales-de-la-tortue-voyageuse)
-- [Le jeu de kim : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/le-jeu-de-kim)
-- [Kandis : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/kandis)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
