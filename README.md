@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Le cercle (vitesse de réaction) : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/le-cercle-vitesse-de-reaction)
+<!-- BLOG-POST-LIST:START -->- [Le kick-ball : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-kick-ball)
+- [Le livreur de journaux : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/le-livreur-de-journaux)
+- [La fureur des titres ! : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-fureur-des-titres)
+- [Le cercle (vitesse de réaction) : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/le-cercle-vitesse-de-reaction)
 - [Le président : jeux de cartes](https://animenpoche.fr/jeux/jeux-de-cartes/le-president)
 - [Bâton roule : jeux de mémoire](https://animenpoche.fr/jeux/jeux-de-memoire/baton-roule)
 - [Un ou plusieurs crocodiles dans le lac : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/un-ou-plusieurs-crocodiles-dans-le-lac)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Garder le contact : jeux de confiance](https://animenpoche.fr/jeux/jeux-de-confiance/garder-le-contact)
 - [La tornade des prénoms : jeux de connaissance](https://animenpoche.fr/jeux/jeux-de-connaissance/la-tornade-des-prenoms)
 - [L'esquive : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/l-esquive)
-- [La tour naturelle : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/la-tour-naturelle)
-- [Le géant vert : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/le-geant-vert)
-- [Ni oui, ni non : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/ni-oui-ni-non)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
