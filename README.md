@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Le kick-ball : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-kick-ball)
+<!-- BLOG-POST-LIST:START -->- [Le gardien de la tour : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-gardien-de-la-tour)
+- [Les jumeaux de l'amitié : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/les-jumeaux-de-l-amitie)
+- [À la chasse (longue paume) : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/a-la-chasse-longue-paume)
+- [Le kick-ball : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-kick-ball)
 - [Le livreur de journaux : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/le-livreur-de-journaux)
 - [La fureur des titres ! : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-fureur-des-titres)
 - [Le cercle (vitesse de réaction) : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/le-cercle-vitesse-de-reaction)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [La balade cailloux : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/la-balade-cailloux)
 - [Les rennes égarés : jeux d'observation](https://animenpoche.fr/jeux/jeux-d-observation/les-rennes-egares)
 - [Qui a le ballon ? : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/qui-a-le-ballon)
-- [Garder le contact : jeux de confiance](https://animenpoche.fr/jeux/jeux-de-confiance/garder-le-contact)
-- [La tornade des prénoms : jeux de connaissance](https://animenpoche.fr/jeux/jeux-de-connaissance/la-tornade-des-prenoms)
-- [L'esquive : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/l-esquive)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
