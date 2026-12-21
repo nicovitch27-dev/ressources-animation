@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Le tir tactique : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-tir-tactique)
+<!-- BLOG-POST-LIST:START -->- [Les 3 Tapes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/les-3-tapes)
+- [Les Trois Allumettes : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/les-trois-allumettes)
+- [La quête du feu : grands jeux](https://animenpoche.fr/jeux/grands-jeux/la-quete-du-feu)
+- [Le tir tactique : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-tir-tactique)
 - [Question rapide : jeux de connaissance](https://animenpoche.fr/jeux/jeux-de-connaissance/question-rapide)
 - [Le secret de la colo : grands jeux](https://animenpoche.fr/jeux/grands-jeux/le-secret-de-la-colo)
 - [Le gardien de la tour : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-gardien-de-la-tour)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Les Pieds Transporteurs : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/les-pieds-transporteurs)
 - [Le chamboule-pièces (Penny Pitch) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-chamboule-pieces-penny-pitch)
 - [Formules secrètes : grands jeux](https://animenpoche.fr/jeux/grands-jeux/formules-secretes)
-- [Codage - décodage : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/codage-decodage)
-- [Les couleurs de Holi : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/les-couleurs-de-holi)
-- [Le paquet caché : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/le-paquet-cache)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
