@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Les 3 Tapes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/les-3-tapes)
+<!-- BLOG-POST-LIST:START -->- [Le lanceur nageur : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-lanceur-nageur)
+- [De main à main : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/de-main-a-main)
+- [Sepa (volant aux pieds) : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/sepa-volant-aux-pieds)
+- [Les 3 Tapes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/les-3-tapes)
 - [Les Trois Allumettes : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/les-trois-allumettes)
 - [La quête du feu : grands jeux](https://animenpoche.fr/jeux/grands-jeux/la-quete-du-feu)
 - [Le tir tactique : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-tir-tactique)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
 - [Le filet du pêcheur : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-filet-du-pecheur)
 - [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
-- [Les Pieds Transporteurs : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/les-pieds-transporteurs)
-- [Le chamboule-pièces (Penny Pitch) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-chamboule-pieces-penny-pitch)
-- [Formules secrètes : grands jeux](https://animenpoche.fr/jeux/grands-jeux/formules-secretes)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
