@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Le lanceur nageur : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-lanceur-nageur)
+<!-- BLOG-POST-LIST:START -->- [Je n'irai pas chez toi : jeux de lutte](https://animenpoche.fr/jeux/jeux-de-lutte/je-n-irai-pas-chez-toi)
+- [Assassin : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/assassin)
+- [L'averse des consignes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/l-averse-des-consignes)
+- [Le lanceur nageur : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-lanceur-nageur)
 - [De main à main : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/de-main-a-main)
 - [Sepa (volant aux pieds) : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/sepa-volant-aux-pieds)
 - [Les 3 Tapes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/les-3-tapes)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Chat ombre : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/chat-ombre)
 - [La météo du corps : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-meteo-du-corps)
 - [Ziggy, Ziggy : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/ziggy-ziggy)
-- [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
-- [Le filet du pêcheur : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-filet-du-pecheur)
-- [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
