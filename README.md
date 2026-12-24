@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Je n'irai pas chez toi : jeux de lutte](https://animenpoche.fr/jeux/jeux-de-lutte/je-n-irai-pas-chez-toi)
+<!-- BLOG-POST-LIST:START -->- [Attrape le gobelet : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/attrape-le-gobelet)
+- [Relais tunnel : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/relais-tunnel)
+- [L'histoire qui fait frissonner : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/l-histoire-qui-fait-frissonner)
+- [Je n'irai pas chez toi : jeux de lutte](https://animenpoche.fr/jeux/jeux-de-lutte/je-n-irai-pas-chez-toi)
 - [Assassin : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/assassin)
 - [L'averse des consignes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/l-averse-des-consignes)
 - [Le lanceur nageur : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-lanceur-nageur)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Scavenger hunt : grands jeux](https://animenpoche.fr/jeux/grands-jeux/scavenger-hunt)
 - [Le carré à quatre : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-carre-a-quatre)
 - [L'équilibre du flamant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-equilibre-du-flamant)
-- [Chat ombre : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/chat-ombre)
-- [La météo du corps : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-meteo-du-corps)
-- [Ziggy, Ziggy : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/ziggy-ziggy)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
