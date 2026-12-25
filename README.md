@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Attrape le gobelet : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/attrape-le-gobelet)
+<!-- BLOG-POST-LIST:START -->- [La pêche fructueuse : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/la-peche-fructueuse)
+- [La danse des îles : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-danse-des-iles)
+- [Che-min-libre : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/che-min-libre)
+- [Attrape le gobelet : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/attrape-le-gobelet)
 - [Relais tunnel : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/relais-tunnel)
 - [L'histoire qui fait frissonner : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/l-histoire-qui-fait-frissonner)
 - [Je n'irai pas chez toi : jeux de lutte](https://animenpoche.fr/jeux/jeux-de-lutte/je-n-irai-pas-chez-toi)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Un ou plusieurs crocodiles dans le lac : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/un-ou-plusieurs-crocodiles-dans-le-lac)
 - [Ciel-Terre-Mer : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/ciel-terre-mer)
 - [Kabaddi : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/kabaddi)
-- [Scavenger hunt : grands jeux](https://animenpoche.fr/jeux/grands-jeux/scavenger-hunt)
-- [Le carré à quatre : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-carre-a-quatre)
-- [L'équilibre du flamant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-equilibre-du-flamant)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
