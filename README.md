@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Balle au toit : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/balle-au-toit)
+<!-- BLOG-POST-LIST:START -->- [La bataille des continents : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/la-bataille-des-continents)
+- [Les bâtonnets à cloche-pied : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/les-batonnets-a-cloche-pied)
+- [Aller contourner l'obstacle : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/aller-contourner-l-obstacle)
+- [Balle au toit : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/balle-au-toit)
 - [Renards Et Corbeau : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/renards-et-corbeau)
 - [Le jeu de l'hyène : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/le-jeu-de-l-hyene)
 - [Messagers et combattants : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/messagers-et-combattants)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Le gardien de la tour : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-gardien-de-la-tour)
 - [Les jumeaux de l'amitié : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/les-jumeaux-de-l-amitie)
 - [À la chasse (longue paume) : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/a-la-chasse-longue-paume)
-- [Le kick-ball : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-kick-ball)
-- [Le livreur de journaux : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/le-livreur-de-journaux)
-- [La fureur des titres ! : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-fureur-des-titres)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
