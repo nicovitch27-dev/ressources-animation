@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [La bataille des continents : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/la-bataille-des-continents)
+<!-- BLOG-POST-LIST:START -->- [Le train des passagers : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-train-des-passagers)
+- [Les deux camps (Tir au bras) : jeux de contact](https://animenpoche.fr/jeux/jeux-de-contact/les-deux-camps-tir-au-bras)
+- [L'histoire à trois mots : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/l-histoire-a-trois-mots)
+- [La bataille des continents : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/la-bataille-des-continents)
 - [Les bâtonnets à cloche-pied : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/les-batonnets-a-cloche-pied)
 - [Aller contourner l'obstacle : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/aller-contourner-l-obstacle)
 - [Balle au toit : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/balle-au-toit)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Le tir tactique : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-tir-tactique)
 - [Question rapide : jeux de connaissance](https://animenpoche.fr/jeux/jeux-de-connaissance/question-rapide)
 - [Le secret de la colo : grands jeux](https://animenpoche.fr/jeux/grands-jeux/le-secret-de-la-colo)
-- [Le gardien de la tour : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-gardien-de-la-tour)
-- [Les jumeaux de l'amitié : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/les-jumeaux-de-l-amitie)
-- [À la chasse (longue paume) : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/a-la-chasse-longue-paume)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
