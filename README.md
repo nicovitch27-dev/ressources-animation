@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Le train des passagers : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-train-des-passagers)
+<!-- BLOG-POST-LIST:START -->- [L'alphabet du parachute : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/l-alphabet-du-parachute)
+- [Rapporter dans la caisse : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/rapporter-dans-la-caisse)
+- [Improvisons une histoire : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/improvisons-une-histoire)
+- [Le train des passagers : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-train-des-passagers)
 - [Les deux camps (Tir au bras) : jeux de contact](https://animenpoche.fr/jeux/jeux-de-contact/les-deux-camps-tir-au-bras)
 - [L'histoire à trois mots : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/l-histoire-a-trois-mots)
 - [La bataille des continents : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/la-bataille-des-continents)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Les 3 Tapes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/les-3-tapes)
 - [Les Trois Allumettes : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/les-trois-allumettes)
 - [La quête du feu : grands jeux](https://animenpoche.fr/jeux/grands-jeux/la-quete-du-feu)
-- [Le tir tactique : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-tir-tactique)
-- [Question rapide : jeux de connaissance](https://animenpoche.fr/jeux/jeux-de-connaissance/question-rapide)
-- [Le secret de la colo : grands jeux](https://animenpoche.fr/jeux/grands-jeux/le-secret-de-la-colo)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
