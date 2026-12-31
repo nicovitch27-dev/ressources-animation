@@ -6,7 +6,10 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [L'alphabet du parachute : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/l-alphabet-du-parachute)
+<!-- BLOG-POST-LIST:START -->- [Lupo de le Ore : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/lupo-de-le-ore)
+- [Les carrés ruinés : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/les-carres-ruines)
+- [Une chasse aux trésors : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/une-chasse-aux-tresors)
+- [L'alphabet du parachute : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/l-alphabet-du-parachute)
 - [Rapporter dans la caisse : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/rapporter-dans-la-caisse)
 - [Improvisons une histoire : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/improvisons-une-histoire)
 - [Le train des passagers : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-train-des-passagers)
@@ -33,9 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Le lanceur nageur : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-lanceur-nageur)
 - [De main à main : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/de-main-a-main)
 - [Sepa (volant aux pieds) : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/sepa-volant-aux-pieds)
-- [Les 3 Tapes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/les-3-tapes)
-- [Les Trois Allumettes : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/les-trois-allumettes)
-- [La quête du feu : grands jeux](https://animenpoche.fr/jeux/grands-jeux/la-quete-du-feu)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
