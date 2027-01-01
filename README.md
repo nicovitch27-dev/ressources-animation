@@ -6,7 +6,8 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 
 ## Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Lupo de le Ore : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/lupo-de-le-ore)
+<!-- BLOG-POST-LIST:START -->- [La maison du p'tit bonhomme : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-maison-du-p-tit-bonhomme)
+- [Lupo de le Ore : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/lupo-de-le-ore)
 - [Les carrés ruinés : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/les-carres-ruines)
 - [Une chasse aux trésors : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/une-chasse-aux-tresors)
 - [L'alphabet du parachute : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/l-alphabet-du-parachute)
@@ -21,6 +22,7 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Balle au toit : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/balle-au-toit)
 - [Renards Et Corbeau : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/renards-et-corbeau)
 - [Le jeu de l'hyène : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/le-jeu-de-l-hyene)
+- [La piste glacée (Miroir) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/la-piste-glacee-miroir)
 - [Messagers et combattants : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/messagers-et-combattants)
 - [Objets insolites : jeux d'observation](https://animenpoche.fr/jeux/jeux-d-observation/objets-insolites)
 - [L'alibi : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/l-alibi)
@@ -34,8 +36,6 @@ Chaque fiche donne les règles, le matériel, l'âge conseillé, le nombre de jo
 - [Assassin : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/assassin)
 - [L'averse des consignes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/l-averse-des-consignes)
 - [Le lanceur nageur : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-lanceur-nageur)
-- [De main à main : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/de-main-a-main)
-- [Sepa (volant aux pieds) : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/sepa-volant-aux-pieds)
 <!-- BLOG-POST-LIST:END -->
 
 ## Par où commencer
